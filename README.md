@@ -35,7 +35,8 @@ Packaged as an agent skill (`SKILL.md`, Claude Code skill format) that any codin
 **As a Claude Code skill:**
 
 ```bash
-git clone <this-repo> ~/.claude/skills/multi-lane-worktree-promotion
+git clone https://github.com/RobertsonPower/multi-lane-worktree-promotion.git \
+  ~/.claude/skills/multi-lane-worktree-promotion
 ```
 
 (or into `<project>/.claude/skills/` for a single project).
