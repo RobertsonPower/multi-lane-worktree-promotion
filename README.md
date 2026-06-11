@@ -49,3 +49,7 @@ The push/fetch commands are parameters. Plain GitHub/GitLab needs `git push` / `
 ## Provenance
 
 Extracted from a production multi-agent setup (two agents + one human operator on the same repository) after the workflow's gaps — hard-coded lane names, a missing lane resync, an undefined preflight — caused real confusion and were fixed and re-proven live.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
